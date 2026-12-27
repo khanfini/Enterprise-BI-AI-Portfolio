@@ -162,41 +162,39 @@ flowchart LR
 
 **Example:** مشتری محصول مناسب را با گفت‌وگو پیدا می‌کند و مسیر خرید را بر اساس اطلاعات کاتالوگ دنبال می‌کند.
 
-## Enterprise dashboard gallery | نمونه داشبوردهای سازمانی
+## گالری داشبوردهای سازمانی
 
-**Privacy-safe visual reconstructions based on actual PBIX report metadata.** The following five images reproduce selected analytical capabilities and visual types from my enterprise Power BI reports using a newly designed presentation layout and entirely fictional datasets. They are **not production screenshots** and do not contain company data, employee details, customer identities, server connections, or proprietary PBIX files.
+پنج نمونه تصویری فارسی، براساس ساختار تحلیلی و شاخص‌های گزارش‌های سازمانی Power BI طراحی شده‌اند. برای رعایت محرمانگی، تمامی مقادیر، نام شعب و اطلاعات مشتریان در این تصاویر فرضی‌اند؛ این‌ها تصاویر محیط عملیاتی یا فایل‌های اصلی سازمان نیستند.
 
-### 1. HR analytics — منابع انسانی و ترک خدمت
-تحلیل روند خروج، نرخ ترک خدمت، سابقه کارکنان، دلایل خروج و مقایسه واحدها و شعب. کاربرد: شناسایی گلوگاه‌های نگهداشت نیروی انسانی و اولویت‌بندی بررسی‌های مدیریتی.
+### ۱. داشبورد منابع انسانی و خروج از خدمت
+تحلیل روند خروج، نرخ ترک خدمت، سابقه کارکنان، دلایل خروج و مقایسه واحدها و شعب. کاربرد: شناسایی مسائل نگهداشت نیروی انسانی و اولویت‌بندی بررسی‌های مدیریتی.
 
-[![HR workforce turnover dashboard — synthetic data](assets/dashboards/hr-workforce-turnover.png)](assets/dashboards/hr-workforce-turnover.png)
+[![داشبورد فارسی منابع انسانی](assets/dashboards/hr-workforce-turnover.png)](assets/dashboards/hr-workforce-turnover.png)
 
-### 2. Sales analytics — فروش وزنی و عملکرد تجاری
-تحلیل فروش وزنی، رشد سالانه، میانگین خرید مشتری، تنوع اقلام، مقایسه گروه کالا، کانال و مناطق. کاربرد: بررسی رشد فروش و شناسایی فرصت‌های بهبود عملکرد. بازسازی بر اساس نسخه جدید گزارش فروش.
+### ۲. داشبورد فروش وزنی و عملکرد تجاری
+تحلیل فروش وزنی، رشد سالانه، میانگین خرید مشتری، تنوع اقلام، مقایسه گروه کالا، کانال و مناطق. کاربرد: بررسی رشد فروش و شناسایی فرصت‌های بهبود عملکرد.
 
-[![Weighted sales performance dashboard — synthetic data](assets/dashboards/sales-weighted-performance.png)](assets/dashboards/sales-weighted-performance.png)
+[![داشبورد فارسی فروش وزنی](assets/dashboards/sales-weighted-performance.png)](assets/dashboards/sales-weighted-performance.png)
 
-### 3. TV-BI — پایش مدیریتی تحقق اهداف
-نمایش میزان تحقق اهداف به تفکیک مناطق و گروه محصول، رتبه‌بندی شعب و روزهای کاری با هدف ارائه نمای مدیریتی مناسب مانیتورینگ.
+### ۳. داشبورد مدیریتی تحقق اهداف فروش
+نمایش میزان تحقق اهداف به تفکیک مناطق و گروه محصول، رتبه‌بندی شعب و روزهای کاری با هدف ارائه نمای مدیریتی مناسب پایش روزانه.
 
-[![TV-BI target achievement monitor — synthetic data](assets/dashboards/tv-bi-target-monitor.png)](assets/dashboards/tv-bi-target-monitor.png)
+[![داشبورد فارسی تحقق اهداف فروش](assets/dashboards/tv-bi-target-monitor.png)](assets/dashboards/tv-bi-target-monitor.png)
 
-### 4. Customer intelligence — بخش‌بندی RFM
-ماتریس سگمنت مشتریان و نمودار پراکندگی رفتار خرید بر اساس تازگی، تکرار و ارزش پولی. کاربرد: اولویت‌بندی مشتریان ارزشمند، مشتریان در معرض ریزش و فرصت‌های توسعه.
+### ۴. داشبورد بخش‌بندی مشتریان براساس رفتار خرید
+ماتریس گروه‌بندی مشتریان و نمودار پراکندگی رفتار خرید بر مبنای تازگی، تکرار و ارزش پولی خرید (RFM). کاربرد: اولویت‌بندی مشتریان ارزشمند، مشتریان در معرض ریزش و فرصت‌های توسعه.
 
-[![Customer RFM segmentation dashboard — synthetic data](assets/dashboards/customer-rfm.png)](assets/dashboards/customer-rfm.png)
+[![داشبورد فارسی بخش‌بندی مشتریان](assets/dashboards/customer-rfm.png)](assets/dashboards/customer-rfm.png)
 
-### 5. Customer intelligence — ارزش طول عمر مشتری (CLV)
-نمایی از ارزش طول عمر مشتری به تفکیک کانال و گروه ارزش، توزیع فروش و رتبه‌بندی نمونه مشتریان. کاربرد: تصمیم‌گیری برای حفظ و توسعه رابطه با مشتریان.
+### ۵. داشبورد ارزش طول عمر مشتریان
+نمایی از ارزش طول عمر مشتری (CLV) به تفکیک کانال و گروه ارزش، توزیع فروش و رتبه‌بندی نمونه مشتریان. کاربرد: تصمیم‌گیری برای حفظ و توسعه رابطه با مشتریان.
 
-[![Customer lifetime value dashboard — synthetic data](assets/dashboards/customer-clv.png)](assets/dashboards/customer-clv.png)
+[![داشبورد فارسی ارزش طول عمر مشتری](assets/dashboards/customer-clv.png)](assets/dashboards/customer-clv.png)
 
-### Additional previously published sample
-[![Sales dashboard representative sample](https://raw.githubusercontent.com/khanfini/sample-bi-project/main/1.jpg)](https://github.com/khanfini/sample-bi-project/blob/main/1.jpg)
+### نمونه تکمیلی منتشرشده پیشین
+[![نمونه داشبورد فروش](https://raw.githubusercontent.com/khanfini/sample-bi-project/main/1.jpg)](https://github.com/khanfini/sample-bi-project/blob/main/1.jpg)
 
-*Previously published separate portfolio sample; not a new export from the private enterprise report archive.*
-
-[Customer-risk SQL and interactive synthetic demo](https://github.com/khanfini/Nexus)
+[نمونه تعاملی تحلیل ریسک مشتری و پرس‌وجوی SQL](https://github.com/khanfini/Nexus)
 
 ## AI use cases and visual previews
 
