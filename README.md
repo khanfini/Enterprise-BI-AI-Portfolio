@@ -12,7 +12,7 @@
 |---|---|
 | Semantic models | Enterprise SSAS Tabular models for sales, distribution, customer, finance and planning |
 | Data engineering | SSIS staging, incremental loading and model processing workflows; 120 DTSX files in a reviewed archive |
-| Enterprise reporting | Power BI Report Server; 20 PBIX files in a reviewed dashboard archive |
+| Enterprise reporting | Power BI Report Server; 21 PBIX files in the private dashboard archive |
 | Applied AI | SSAS and SQL agents, retrieval-augmented generation, multi-provider LLM orchestration, evaluation and authorization-aware architecture |
 | Application development | Django, PostgreSQL, SQL Server integration, workflow, scoped access, audit and deployment preparation |
 
@@ -66,7 +66,7 @@ flowchart LR
 ### 3. Enterprise Power BI Dashboards — داشبوردهای مدیریت و عملیات
 **Technology:** Power BI · PBIRS · DAX · SSAS · SSRS
 
-**Scope:** گزارش فروش، مالی، خزانه‌داری، منابع انسانی، مشتریان، توزیع، تحقق هدف و نقشه. ۲۰ فایل PBIX در آرشیو داشبورد.
+**Scope:** گزارش فروش، مالی، خزانه‌داری، منابع انسانی، مشتریان، توزیع، تحقق هدف و نقشه. ۲۱ فایل PBIX در آرشیو خصوصی داشبورد.
 
 **Business use:** شفافیت وضعیت عملکرد و تحلیل از سطح مدیران ارشد تا شعب و فروشندگان.
 
@@ -162,20 +162,41 @@ flowchart LR
 
 **Example:** مشتری محصول مناسب را با گفت‌وگو پیدا می‌کند و مسیر خرید را بر اساس اطلاعات کاتالوگ دنبال می‌کند.
 
-## Public sample dashboard gallery
+## Enterprise dashboard gallery | نمونه داشبوردهای سازمانی
 
-The images below are already published in the separate [BI dashboard portfolio](https://github.com/khanfini/sample-bi-project). They are representative samples according to that repository's README, not a newly released production report.
+**Privacy-safe visual reconstructions based on actual PBIX report metadata.** The following five images reproduce selected analytical capabilities and visual types from my enterprise Power BI reports using a newly designed presentation layout and entirely fictional datasets. They are **not production screenshots** and do not contain company data, employee details, customer identities, server connections, or proprietary PBIX files.
 
-### Sales analytics and geographic performance
+### 1. HR analytics — منابع انسانی و ترک خدمت
+تحلیل روند خروج، نرخ ترک خدمت، سابقه کارکنان، دلایل خروج و مقایسه واحدها و شعب. کاربرد: شناسایی گلوگاه‌های نگهداشت نیروی انسانی و اولویت‌بندی بررسی‌های مدیریتی.
+
+[![HR workforce turnover dashboard — synthetic data](assets/dashboards/hr-workforce-turnover.png)](assets/dashboards/hr-workforce-turnover.png)
+
+### 2. Sales analytics — فروش وزنی و عملکرد تجاری
+تحلیل فروش وزنی، رشد سالانه، میانگین خرید مشتری، تنوع اقلام، مقایسه گروه کالا، کانال و مناطق. کاربرد: بررسی رشد فروش و شناسایی فرصت‌های بهبود عملکرد. بازسازی بر اساس نسخه جدید گزارش فروش.
+
+[![Weighted sales performance dashboard — synthetic data](assets/dashboards/sales-weighted-performance.png)](assets/dashboards/sales-weighted-performance.png)
+
+### 3. TV-BI — پایش مدیریتی تحقق اهداف
+نمایش میزان تحقق اهداف به تفکیک مناطق و گروه محصول، رتبه‌بندی شعب و روزهای کاری با هدف ارائه نمای مدیریتی مناسب مانیتورینگ.
+
+[![TV-BI target achievement monitor — synthetic data](assets/dashboards/tv-bi-target-monitor.png)](assets/dashboards/tv-bi-target-monitor.png)
+
+### 4. Customer intelligence — بخش‌بندی RFM
+ماتریس سگمنت مشتریان و نمودار پراکندگی رفتار خرید بر اساس تازگی، تکرار و ارزش پولی. کاربرد: اولویت‌بندی مشتریان ارزشمند، مشتریان در معرض ریزش و فرصت‌های توسعه.
+
+[![Customer RFM segmentation dashboard — synthetic data](assets/dashboards/customer-rfm.png)](assets/dashboards/customer-rfm.png)
+
+### 5. Customer intelligence — ارزش طول عمر مشتری (CLV)
+نمایی از ارزش طول عمر مشتری به تفکیک کانال و گروه ارزش، توزیع فروش و رتبه‌بندی نمونه مشتریان. کاربرد: تصمیم‌گیری برای حفظ و توسعه رابطه با مشتریان.
+
+[![Customer lifetime value dashboard — synthetic data](assets/dashboards/customer-clv.png)](assets/dashboards/customer-clv.png)
+
+### Additional previously published sample
 [![Sales dashboard representative sample](https://raw.githubusercontent.com/khanfini/sample-bi-project/main/1.jpg)](https://github.com/khanfini/sample-bi-project/blob/main/1.jpg)
 
-### Sales trend analysis
-[![Sales trend representative sample](https://raw.githubusercontent.com/khanfini/sample-bi-project/main/5.png)](https://github.com/khanfini/sample-bi-project/blob/main/5.png)
+*Previously published separate portfolio sample; not a new export from the private enterprise report archive.*
 
-### HR analytics navigation
-[![HR analytics representative sample](https://raw.githubusercontent.com/khanfini/sample-bi-project/main/7.png)](https://github.com/khanfini/sample-bi-project/blob/main/7.png)
-
-[More existing dashboard examples](https://github.com/khanfini/sample-bi-project) · [Customer-risk SQL and interactive synthetic demo](https://github.com/khanfini/Nexus)
+[Customer-risk SQL and interactive synthetic demo](https://github.com/khanfini/Nexus)
 
 ## AI use cases and visual previews
 
