@@ -37,6 +37,12 @@ flowchart LR
 
 *Illustrative architecture: the data and system boundaries above show the portfolio's complementary capabilities, not a diagram of a specific production network.*
 
+## Illustrative project capability previews
+
+![Illustrative project capability previews with synthetic data](assets/project-capability-previews.png)
+
+*These four mockups demonstrate the documented capabilities using fictional values; they are not production screenshots.*
+
 ## Project portfolio
 
 ### 1. Enterprise SSAS Semantic Models — مدل‌های سازمانی SSAS
